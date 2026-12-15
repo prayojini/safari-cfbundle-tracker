@@ -14,5 +14,13 @@
     "safari_version": "27.2",
     "CFBundleVersion": "21625.2.8.18.4",
     "size_bytes": 256133120
+  },
+  {
+    "last_updated": "2026-12-15T06:43:22Z",
+    "macos_name": "Tahoe",
+    "macos_version": "26.7.3",
+    "safari_version": "27.3",
+    "CFBundleVersion": "21626.1.17.18.2",
+    "size_bytes": 260839424
   }
 ]

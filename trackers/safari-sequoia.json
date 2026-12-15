@@ -1,8 +1,8 @@
 {
-  "last_updated":    "2026-10-26T21:26:34Z",
+  "last_updated":    "2026-12-15T06:43:25Z",
   "macos_name":      "Sequoia",
-  "macos_version":   "15.7.9",
-  "safari_version":  "27.2",
-  "CFBundleVersion": "20625.2.8.18.4",
-  "size_bytes":      244451328
+  "macos_version":   "15.8.3",
+  "safari_version":  "27.3",
+  "CFBundleVersion": "20626.1.17.18.2",
+  "size_bytes":      248541184
 }

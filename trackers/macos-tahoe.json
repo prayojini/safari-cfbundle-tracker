@@ -1,8 +1,8 @@
 {
-  "last_updated":   "2026-11-10T13:24:20Z",
+  "last_updated":   "2026-12-15T06:43:22Z",
   "macos_name":     "Tahoe",
-  "host_version":   "26.7.2",
-  "update_version": "26.7.3",
-  "update_label":   "macOS Tahoe 26.7.3-25G342",
-  "size_bytes":     2566822912
+  "host_version":   "26.7.3",
+  "update_version": "26.7.4",
+  "update_label":   "macOS Tahoe 26.7.4-25G429",
+  "size_bytes":     3009784832
 }
