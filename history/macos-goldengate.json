@@ -14,5 +14,13 @@
     "update_version": "27.3",
     "update_label": "macOS 27.3-26C62",
     "size_bytes": 7369816064
+  },
+  {
+    "last_updated": "2026-12-21T21:29:43Z",
+    "macos_name": "GoldenGate",
+    "host_version": "27.0.1",
+    "update_version": "27.3.1",
+    "update_label": "macOS 27.3.1-26C91",
+    "size_bytes": 7351847936
   }
 ]

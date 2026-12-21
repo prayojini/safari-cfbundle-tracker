@@ -1,8 +1,8 @@
 {
-  "last_updated":   "2026-12-15T06:43:25Z",
+  "last_updated":   "2026-12-21T21:29:51Z",
   "macos_name":     "Sequoia",
   "host_version":   "15.8.3",
-  "update_version": "15.8.4",
-  "update_label":   "macOS Sequoia 15.8.4-24H326",
-  "size_bytes":     2278414336
+  "update_version": "15.8.5",
+  "update_label":   "macOS Sequoia 15.8.5-24H350",
+  "size_bytes":     2281420800
 }
